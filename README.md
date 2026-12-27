@@ -130,3 +130,9 @@ npm run format:check
 ```
 
 GitHub Actions runs those three checks on Node 22.
+
+## Exam practice
+
+Open **Notendictee & zingen** or open `examen.html` directly. Both exercises use natural notes, one to eight per round, in treble or bass clef. For dictation, click the staff in order or focus it and use Up, Down and Enter. The session score counts correct notes.
+
+For sight singing, allow microphone access on localhost or HTTPS and use headphones. No recordings are stored or sent. The trainer checks pitch only. Hold within 45 cents for 320 ms to advance. A sustained miss of 400 ms costs the point even if corrected. Eigen ligging accepts any octave for each note. Zoals geschreven checks the written octave. Use the reference C4 or play a preview before starting the microphone.

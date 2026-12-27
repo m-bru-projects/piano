@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Examentraining · Piano</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="examen.css" />
+    <script defer src="examen.js"></script>
+  </head>
+  <body>
+    <main id="training">
+      <header><a href="index.html">← Pianobibliotheek</a><span id="score"></span></header>
+      <p class="eyebrow">Piano / Examentraining</p>
+      <h1>Gehoor &amp; zang</h1>
+      <nav aria-label="Oefening">
+        <button id="dict" aria-pressed="true">Notendictee</button
+        ><button id="sing" aria-pressed="false">Zingen</button>
+      </nav>
+      <section>
+        <div class="settings">
+          <label
+            >Sleutel<select id="clef">
+              <option value="g">Sol (viool)</option>
+              <option value="f">Fa (bas)</option>
+              <option value="both">Afwisselend</option>
+            </select></label
+          >
+          <label
+            >Noten<select id="count">
+              <option>1</option>
+              <option>2</option>
+              <option>3</option>
+              <option>4</option>
+              <option>5</option>
+              <option>6</option>
+              <option>7</option>
+              <option>8</option>
+            </select></label
+          >
+          <label
+            >Bereik<select id="range">
+              <option value="5">5 tonen</option>
+              <option value="8">Octaaf</option>
+              <option value="13">Hele balk + hulplijnen</option>
+            </select></label
+          >
+          <label id="octaves" hidden
+            >Octaaf<select id="oct">
+              <option value="free">Eigen ligging</option>
+              <option value="exact">Zoals geschreven</option>
+            </select></label
+          >
+        </div>
+        <p id="guide"></p>
+        <div class="paper">
+          <svg id="staff" role="img" aria-label="Notenbalk" tabindex="0"></svg>
+        </div>
+        <div class="tools">
+          <button id="play">▶ Luister</button>
+          <button id="ref">Referentie · do4</button>
+          <button id="undo">Herstel laatste</button>
+          <button id="mic" hidden>Start microfoon</button>
+        </div>
+        <div class="feedback" aria-live="polite">
+          <strong id="status"></strong>
+          <div id="detail"></div>
+        </div>
+        <div class="actions">
+          <button id="next">Nieuwe opgave</button><button id="check">Controleer</button>
+        </div>
+      </section>
+      <p id="hint"></p>
+    </main>
+  </body>
+</html>

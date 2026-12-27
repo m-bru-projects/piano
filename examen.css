@@ -1,0 +1,147 @@
+#training {
+  max-width: 900px;
+  margin: auto;
+  padding: 24px clamp(12px, 4vw, 36px);
+  --green: #176855;
+  --red: #af372a;
+}
+#training header,
+.actions,
+.tools,
+.settings,
+#training nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+#training header,
+.actions {
+  justify-content: space-between;
+}
+#training header {
+  margin-bottom: 36px;
+  font-size: 14px;
+}
+#training a,
+#score {
+  color: var(--green);
+  font-weight: 650;
+  text-underline-offset: 4px;
+}
+#training h1 {
+  font:
+    normal clamp(34px, 6vw, 52px) Georgia,
+    serif;
+  margin: 4px 0 20px;
+}
+#training section {
+  background: var(--surface);
+  padding: clamp(12px, 3vw, 26px);
+  border: 1px solid var(--line);
+  border-radius: 0 16px 16px 16px;
+  box-shadow: var(--shadow);
+}
+#training button,
+#training select {
+  border: 1px solid var(--line-strong);
+  background: white;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+}
+#training nav button {
+  border-radius: 12px 12px 0 0;
+  padding: 13px 22px;
+}
+#training button[aria-pressed='true'],
+#training #check,
+#training #mic,
+#training #play {
+  background: var(--green);
+  color: white;
+  border-color: var(--green);
+}
+#training button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+#training button:enabled:hover {
+  filter: brightness(0.92);
+}
+#training label {
+  font-size: 13px;
+  font-weight: 650;
+  color: #58564f;
+  flex: auto;
+}
+#training select {
+  display: block;
+  width: 100%;
+  margin-top: 5px;
+}
+#guide,
+#hint,
+.feedback {
+  line-height: 1.55;
+  font-size: 15px;
+}
+#hint {
+  color: #625e54;
+}
+.paper {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: auto;
+}
+#staff {
+  display: block;
+  width: 100%;
+  height: 230px;
+  cursor: crosshair;
+  touch-action: manipulation;
+}
+.tools {
+  margin: 16px 0;
+}
+.feedback {
+  padding: 14px;
+  background: #edf3ed;
+  color: #144d40;
+  border-radius: 10px;
+  min-height: 54px;
+  margin-bottom: 16px;
+}
+.feedback.miss {
+  background: #fff0e8;
+  color: var(--red);
+}
+@media (max-width: 550px) {
+  #training header {
+    margin-bottom: 18px;
+  }
+  #training button,
+  #training select {
+    font-size: 14px;
+    padding: 10px;
+  }
+  #staff {
+    height: 210px;
+  }
+}
+@media (max-width: 550px) {
+  #training .settings {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  #training select {
+    padding: 8px 4px;
+    min-width: 0;
+  }
+  #staff {
+    height: 188px;
+  }
+}
