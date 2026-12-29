@@ -386,15 +386,22 @@ function startTrainer() {
     }
   };
   $('dict').onclick = () => {
+    $('random').hidden = false;
     singing = false;
     reset();
   };
   $('sing').onclick = () => {
+    $('random').hidden = false;
     singing = true;
     reset();
   };
+  $('pieces').addEventListener('click', () => {
+    stop();
+    silence();
+    singing = false;
+  });
   $('next').onclick = reset;
-  document.querySelectorAll('select').forEach(el => (el.onchange = reset));
+  document.querySelectorAll('#random select').forEach(el => (el.onchange = reset));
   window.addEventListener('resize', draw);
   window.addEventListener('pagehide', () => {
     stop();

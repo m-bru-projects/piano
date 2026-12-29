@@ -6,7 +6,10 @@
     <title>Examentraining · Piano</title>
     <link rel="stylesheet" href="styles.css" />
     <link rel="stylesheet" href="examen.css" />
+    <script defer src="piano-samples.js"></script>
+    <script defer src="zangstukken.js"></script>
     <script defer src="examen.js"></script>
+    <script defer src="zangles.js"></script>
   </head>
   <body>
     <main id="training">
@@ -16,8 +19,70 @@
       <nav aria-label="Oefening">
         <button id="dict" aria-pressed="true">Notendictee</button
         ><button id="sing" aria-pressed="false">Zingen</button>
+        <button id="pieces" aria-pressed="false">Examenstukken</button>
       </nav>
-      <section>
+      <section id="lesson" hidden>
+        <div class="settings">
+          <label
+            >Partituur<select id="piece">
+              <option value="0">Examen zang 1</option>
+              <option value="1">Examen zang deel 2</option>
+            </select></label
+          >
+          <label
+            >Oefenvorm<select id="mode">
+              <option value="full">Hele stuk oefenen</option>
+              <option value="part">Passage oefenen</option>
+              <option value="exam">Proefexamen · dit stuk</option>
+              <option value="both">Proefexamen · beide</option>
+            </select></label
+          >
+          <label>Tempo<select id="speed"></select></label>
+          <label
+            >Octaaf<select id="register">
+              <option value="free">Eigen ligging</option>
+              <option value="exact">Zoals geschreven</option>
+            </select></label
+          >
+        </div>
+        <div class="tools" id="rangeTools" hidden>
+          <button id="backBar" aria-label="Vorige maat">←</button>
+          <label>Van maat<select id="first"></select></label
+          ><label>Tot en met<select id="last"></select></label>
+          <button id="nextBar" aria-label="Volgende maat">→</button>
+          <label><input type="checkbox" id="loop" /> Herhalen</label>
+        </div>
+        <p id="instructions"></p>
+        <div id="transport">
+          <div class="tools">
+            <button id="listen">▶ Piano</button><button id="voice">Zing mee</button
+            ><button id="halt" hidden>■ Stop</button> <strong id="progress"></strong>
+          </div>
+          <progress id="timeline" value="0" max="1" aria-label="Voortgang"></progress>
+          <div id="coach" role="status"></div>
+        </div>
+        <div id="results" hidden></div>
+        <div id="sheet"></div>
+        <p>
+          Klik op een maat om die apart te oefenen. De nummers volgen de originele partituur.
+          Herhalingen staan voluit geschreven.
+        </p>
+        <details>
+          <summary>Hoe wordt je zang beoordeeld?</summary>
+          <p>
+            Zing na twee tellen zonder pianobegeleiding. Gebruik een koptelefoon. De microfoon
+            blijft lokaal en er wordt niets opgenomen. Bij eigen ligging mag je een octaaf hoger of
+            lager zingen.
+          </p>
+          <p>
+            Per noot moet je in minstens de helft van het meetvenster binnen 45 cent zingen. Bij een
+            rust telt stilte. De app controleert toonhoogte binnen de maat en kan bij opeenvolgende
+            gelijke noten de aanzet niet apart beoordelen.
+          </p>
+        </details>
+      </section>
+
+      <section id="random">
         <div class="settings">
           <label
             >Sleutel<select id="clef">

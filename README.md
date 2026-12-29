@@ -136,3 +136,9 @@ GitHub Actions runs those three checks on Node 22.
 Open **Notendictee & zingen** or open `examen.html` directly. Both exercises use natural notes, one to eight per round, in treble or bass clef. For dictation, click the staff in order or focus it and use Up, Down and Enter. The session score counts correct notes.
 
 For sight singing, allow microphone access on localhost or HTTPS and use headphones. No recordings are stored or sent. The trainer checks pitch only. Hold within 45 cents for 320 ms to advance. A sustained miss of 400 ms costs the point even if corrected. Eigen ligging accepts any octave for each note. Zoals geschreven checks the written octave. Use the reference C4 or play a preview before starting the microphone.
+
+### Examenstukken
+
+Open `examen.html#stukken` over localhost or HTTPS. The source measures in `zangstukken.js` come from the two supplied MuseScore files. Playback follows the exported MuseScore measure order, including alternate endings and D.C. al Fine. Select a measure to practise it or set an inclusive range in written order. Piano playback uses the same local samples as the library.
+
+The mock exam covers one or both pieces at their written tempi with a two-beat count-in per piece. It withholds results until the end. Pitch is evaluated during the middle of each note, with a 45-cent tolerance. Rests are scored separately by absence of a detected pitch. Repeated notes at the same pitch do not require a separate attack. No microphone audio is saved.
